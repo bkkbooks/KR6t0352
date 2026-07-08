@@ -1,0 +1,135 @@
+canonical_identifier: bkk:krp/KR6t0352/v1
+canonical_location: https://kanripo.org/bkk/KR6t0352/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0352_001.yaml, hash: 'sha256:0eb57ed639ada9f3b555a0a00056efd7c4027a22219c5b3261c5faed71596385'}
+  - {seq: 2, filename: KR6t0352_002.yaml, hash: 'sha256:44f4bc33c67b77fb86fd5b96df434c54d1d9e3ec0382bd0b2940ab2831376289'}
+  - {seq: 3, filename: KR6t0352_003.yaml, hash: 'sha256:85b288568253211f94c97f420aebd04fb6d29fd235b29cf2e3c6ac21742ee031'}
+  - {seq: 4, filename: KR6t0352_004.yaml, hash: 'sha256:dc2cda2e0b96d43846dcc87c622e44487e063e72f2623f6e54f3f639922a4123'}
+  - {seq: 5, filename: KR6t0352_005.yaml, hash: 'sha256:089ab9250d9503120148c1892005f90ced1f0c3fe0c842af75663a2342f36f9e'}
+  - {seq: 6, filename: KR6t0352_006.yaml, hash: 'sha256:0001fe3a987e1dca25b26b94efed7bcf1ee4b85265b8cb3799d06d843599665e'}
+  - {seq: 7, filename: KR6t0352_007.yaml, hash: 'sha256:fb5ffa964767472f7d0fb67091c3037163407b03c490247a669e476cb3ec283f'}
+  - {seq: 8, filename: KR6t0352_008.yaml, hash: 'sha256:87c7f6eaf6fb321f7ebe37affd49a57122aa77574083fe93f9863ace7eef6ba1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0352_001.markers.yaml, hash: 'sha256:5b472318398678dd04d49cfae0830490884843802dffb8cc575278749f36a43a'}
+  - {seq: 2, role: markers, filename: assets/KR6t0352_002.markers.yaml, hash: 'sha256:6b84c16bc0ed21f88374f010daa189bf4914fc44f54db1361c03a9b709903c74'}
+  - {seq: 3, role: markers, filename: assets/KR6t0352_003.markers.yaml, hash: 'sha256:28991b4d384f4ddaf53b2257c57b7bb3dc35a20cc5da411a3f9f0e2ecbc48169'}
+  - {seq: 4, role: markers, filename: assets/KR6t0352_004.markers.yaml, hash: 'sha256:95a3b980a905b310ac0ae6e78ace5ee9144949d7726f0f6edc46a908d722bb72'}
+  - {seq: 5, role: markers, filename: assets/KR6t0352_005.markers.yaml, hash: 'sha256:04cc50219817cbb5ea633cf5d0d690e9a9bf9bf62fc125fe42c71627bab683c6'}
+  - {seq: 6, role: markers, filename: assets/KR6t0352_006.markers.yaml, hash: 'sha256:015ded1df17003ef4479c6ccd6384090c228bbfd0e4b9af16ee1b95e622e1f77'}
+  - {seq: 7, role: markers, filename: assets/KR6t0352_007.markers.yaml, hash: 'sha256:e4d7d1bd3f5bc5b8fb9fdec0ad8387b49bd5290f86268ed58f9b1720f8f51277'}
+  - {seq: 8, role: markers, filename: assets/KR6t0352_008.markers.yaml, hash: 'sha256:070f31ee387dff0217e21eddbf1e074e4f6a6626dd1245b2636d236b05327a22'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 321
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 853
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 14312
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 145
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20402
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6218
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8382
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 22852
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6t0352_T_008-0626c09.h.8
+    span:
+    - body
+    - 0
+    - 22852
+  label: 顯淨土方便化身土文類六
+  type: section
+  level: 2
+metadata:
+  title: 顯淨土眞實教行證文類
+  identifiers:
+    krp: KR6t0352
+    canon: T
+    vol: '83'
+    'no': '2646'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0352.xml
+  edition:
+    short: bkk
+hash: sha256:3399677a7f6101c1b37d2d3e1bbef458c33d4cac258adab33593d10703f88ea5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

@@ -1,0 +1,130 @@
+canonical_identifier: bkk:krp/KR6t0352/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0352/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0352_001-T.yaml, hash: 'sha256:62f22b64079da6f8468804c5fd50a5371e8c60fe10df1ee29a1663c16a5f9a12'}
+  - {seq: 2, filename: KR6t0352_002-T.yaml, hash: 'sha256:68678f112d971efab2432c2af0f5c886193bbd285967d677a4a7ad870bf0d42c'}
+  - {seq: 3, filename: KR6t0352_003-T.yaml, hash: 'sha256:b6b5bc524fef50a01b07c825e3e1449b1a829bf59dc4196d2b9e8c2e4bf6cdae'}
+  - {seq: 4, filename: KR6t0352_004-T.yaml, hash: 'sha256:ad159b3aca9b6d89ac7adc3fde4e2bc3ab3a10fc662623cfce68ce987cf36bd0'}
+  - {seq: 5, filename: KR6t0352_005-T.yaml, hash: 'sha256:7415d57d36874890b18901b29394c411d2bbcb22875fec37d1a1edce93fdcbd5'}
+  - {seq: 6, filename: KR6t0352_006-T.yaml, hash: 'sha256:60fc4c66d9e93a2d4b9fd940d14d4daa137a84f159568b88af05ee2e6217eabc'}
+  - {seq: 7, filename: KR6t0352_007-T.yaml, hash: 'sha256:8b40da98e292350d05bde203f618119852b5ad811a2dc41345e00942660f4e2a'}
+  - {seq: 8, filename: KR6t0352_008-T.yaml, hash: 'sha256:3f1564e10eea2da046ed59b105198f92db14bb77f9ae1060b450cf23b66b3558'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0352_001-T.markers.yaml, hash: 'sha256:1ae0b91d5ba2242577f3aa1034ec19b58df9d1e78ac39bac910cf4ee28f15a75'}
+  - {seq: 2, role: markers, filename: assets/KR6t0352_002-T.markers.yaml, hash: 'sha256:df19470fda12a4a4c5cbc3a0ab54e95fc660eab46a50185fbc3a1b82c4faeb47'}
+  - {seq: 3, role: markers, filename: assets/KR6t0352_003-T.markers.yaml, hash: 'sha256:46bedc59e8aa99ecc2ad9969f983a655565f739dad716d404d9c81e736f2b757'}
+  - {seq: 4, role: markers, filename: assets/KR6t0352_004-T.markers.yaml, hash: 'sha256:c5f10a698c08f7be8bdeca8d55165702ef2f1446a356fb48bda68ab54fe90a0b'}
+  - {seq: 5, role: markers, filename: assets/KR6t0352_005-T.markers.yaml, hash: 'sha256:3c76494cfd8cb3b41503576824f4b9a98e8dbbfb4de319cb2ebb7bb6486a6d55'}
+  - {seq: 6, role: markers, filename: assets/KR6t0352_006-T.markers.yaml, hash: 'sha256:3b06cf77fdc42fe26426fa06142358270c6595807cc3f3a2b800115ccab80381'}
+  - {seq: 7, role: markers, filename: assets/KR6t0352_007-T.markers.yaml, hash: 'sha256:2c4e4348236a78e348e88be676132d177d2907e90a2c4a0ba1784ec2a9a1ff7e'}
+  - {seq: 8, role: markers, filename: assets/KR6t0352_008-T.markers.yaml, hash: 'sha256:d43ba85b951c616b177079c0c37361c62fba94c024e3c863bdbc9df2aa887ee8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 321
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 853
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 14312
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 145
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 20402
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6218
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8382
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 22852
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6t0352_T_008-0626c09.h.8
+    span:
+    - body
+    - 0
+    - 22852
+  label: 顯淨土方便化身土文類六
+  type: section
+  level: 2
+metadata:
+  title: 顯淨土眞實教行證文類
+  identifiers:
+    krp: KR6t0352
+    canon: T
+    vol: '83'
+    'no': '2646'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0352.xml
+  edition:
+    short: T
+hash: sha256:2028127bd552dc3a15669cd2744bea8e61952998b29c3e3f41cf119f22c72ea8

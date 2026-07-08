@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6t0352/t/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 顯淨土眞實信文類序愚禿釋親鸞集夫以獲得信樂發起自如來選擇願心開闡眞心顯彰從大聖矜哀善巧然末代道俗近世宗師沈自性唯心貶淨土眞證迷定散自心昏金剛眞信爰愚禿釋親鸞信順諸佛如來眞説披閲論家釋家宗義廣蒙三經光澤特開一心華文且至疑問遂出明證誠念佛恩深重不恥人倫哢言忻淨邦徒衆厭穢域庶類雖加取捨莫生毀謗矣
+  hash: sha256:4964fbac7382e561817ad9b1ef3ad30cff5066af0d60ef85ef46ec3a0979139e
+  markers:
+  - {type: 'tls:div-end', offset: 0, content: '', id: KR6t0352_T_003-0590a08.h.3}
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0352_T_004-0600c14.h.4, level: 2, head_text: 顯淨土眞實信文類序}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0352_T_004-0600c14.h.4}
+metadata:
+  title: 顯淨土眞實教行證文類
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0352.xml
+hash: sha256:ad159b3aca9b6d89ac7adc3fde4e2bc3ab3a10fc662623cfce68ce987cf36bd0
